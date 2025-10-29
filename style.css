@@ -1,0 +1,86 @@
+
+.navbar-custom {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  transition: background 0.4s ease, box-shadow 0.4s ease;
+}
+
+.navbar-custom.scrolled {
+  background: rgba(0, 0, 0, 0.9);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.navbar-custom h1 {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  color: #fff !important;
+  position: relative;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  padding: 8px 15px;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #ffcc00;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-link:hover {
+  color: #ffcc00 !important;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 60%;
+}
+
+.nav-link.active {
+  color: #ffcc00 !important;
+}
+
+.hero {
+  background: url("https://media.sweetwater.com/m/insync/2019/07/070919-insync-AnywhereButFOH.jpg")
+    center/cover no-repeat;
+  min-height: 90vh;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.paket-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.paket-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.kontak {
+  background: linear-gradient(120deg, #1a1a1a, #333);
+}
+
+.hero-img {
+  max-height: 90vh;
+  object-fit: cover;
+}
